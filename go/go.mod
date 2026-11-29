@@ -20,9 +20,9 @@ require (
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/gorilla/websocket v1.5.3 // indirect
 	github.com/lib/pq v1.12.3 // indirect
-	github.com/saichler/l8ai v0.0.0-20261128201718-3a6a448a7608 // indirect
-	github.com/saichler/l8common v0.0.0-20261127232957-9a80ff2b0032 // indirect
-	github.com/saichler/l8orm v0.0.0-20261119232002-2800820e4648 // indirect
+	github.com/saichler/l8ai v0.0.0-20261129155821-e2ed2f02c56a // indirect
+	github.com/saichler/l8common v0.0.0-20261129002409-d1cb8d2b3e37 // indirect
+	github.com/saichler/l8orm v0.0.0-20261129152809-07ca2e4a282c // indirect
 	github.com/saichler/l8ql v0.0.0-20261127153911-06a51460c037 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 )
