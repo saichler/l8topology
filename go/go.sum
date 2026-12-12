@@ -6,17 +6,10 @@ github.com/gorilla/websocket v1.5.3 h1:saDtZ6Pbx/0u+bgYQ3q96pZgCzfhKXGPqt7kZ72aN
 github.com/gorilla/websocket v1.5.3/go.mod h1:YR8l580nyteQvAITg2hZ9XVh4b55+EU/adAjf1fMHhE=
 github.com/lib/pq v1.12.3 h1:tTWxr2YLKwIvK90ZXEw8GP7UFHtcbTtty8zsI+YjrfQ=
 github.com/lib/pq v1.12.3/go.mod h1:/p+8NSbOcwzAEI7wiMXFlgydTwcgTr3OSKMsD2BitpA=
-<<<<<<< HEAD
-github.com/saichler/l8bus v0.0.0-20261204050235-83a59657e18d h1:d8EdmldXaYsBHLUCghsfXZ3lhmcaIeSj9j5sWn6Taw8=
-github.com/saichler/l8bus v0.0.0-20261204050235-83a59657e18d/go.mod h1:ZK1m4Zqy9WhGVZXl5znHTr7+/r19rOytqwBqhH02Ui8=
-github.com/saichler/l8orm v0.0.0-20261204224448-9e28142b9fea h1:l/FEP+9pdrZQzCjxoQvN+jmufke8Tfq9pb/63FBr5AY=
-github.com/saichler/l8orm v0.0.0-20261204224448-9e28142b9fea/go.mod h1:FYnievTs9ZZ3WE8pjDC1y2Mu+SnNJa7rPY5q1LJbn+A=
-=======
 github.com/saichler/l8bus v0.0.0-20261212175001-95b42667093a h1:T7ZMR++LFxwRNFgGkabcAnRyTZaj+sFOnMBysIQnz80=
 github.com/saichler/l8bus v0.0.0-20261212175001-95b42667093a/go.mod h1:ZK1m4Zqy9WhGVZXl5znHTr7+/r19rOytqwBqhH02Ui8=
 github.com/saichler/l8orm v0.0.0-20261208005335-90421f3b1964 h1:wFJc8zZa+BMQBIgHx9pYmyYQMeOszPX5lLltr+BMbzc=
 github.com/saichler/l8orm v0.0.0-20261208005335-90421f3b1964/go.mod h1:FYnievTs9ZZ3WE8pjDC1y2Mu+SnNJa7rPY5q1LJbn+A=
->>>>>>> 54330f1 (Update go mod)
 github.com/saichler/l8pollaris v0.0.0-20261118162927-5e0bad7be52b h1:Q6ockhQflWDMA82fQTJZ3rFLwHhKtiEQSP7L2tDdWM4=
 github.com/saichler/l8pollaris v0.0.0-20261118162927-5e0bad7be52b/go.mod h1:rKrN5hhpgU8hjfPZ6R8/iYN7UWhTZ4t168jcwa9HVMQ=
 github.com/saichler/l8ql v0.0.0-20261127153911-06a51460c037 h1:EiWodlrNnyO7QWwUkbpfgXnkfMg9tLt5XSsyjI/1NQc=
@@ -29,18 +22,6 @@ github.com/saichler/l8srlz v0.0.0-20261107231636-a9b4921c0ee0 h1:iiC2rBC8HMlCL64
 github.com/saichler/l8srlz v0.0.0-20261107231636-a9b4921c0ee0/go.mod h1:uDYNwF/5JUA39cg47kX8k+Qh5sI5WjfxgrfmCX5zmwo=
 github.com/saichler/l8test v0.0.0-20261201043628-9b7498083929 h1:h8rIAOzBmxWSArv5s05LzLfg7dD11aY9pe56NfR/Eqk=
 github.com/saichler/l8test v0.0.0-20261201043628-9b7498083929/go.mod h1:C4B8Zpv0L/Di/qB0lOWHOXF3r3Pz/6Oabu730TthWsc=
-<<<<<<< HEAD
-github.com/saichler/l8types v0.0.0-20261204224440-e761e3731ebb h1:tPjZh3Cs4voeObSoMehLvCfTLm26vPR3vsN15g4yPyo=
-github.com/saichler/l8types v0.0.0-20261204224440-e761e3731ebb/go.mod h1:0+Snl9PYq+caqTu6OBVaw7mQVn0TrRY9OJz+GelHuM4=
-github.com/saichler/l8utils v0.0.0-20261205163920-7583a9e3fb43 h1:Sy9jhb2ptMU9n40xkU0/zX7Z1t5jZYwouL07+IpXdEk=
-github.com/saichler/l8utils v0.0.0-20261205163920-7583a9e3fb43/go.mod h1:nKdvYAEGLyHfxPg09oR6OfkJ0SniSbPb+Zi6wr/D5LU=
-github.com/saichler/l8web v0.0.0-20261120204925-7dad0334c0fa h1:aR+KZX1SlDp8FWgc4PLzzlP0mnr0czbCSiUYRNZszOs=
-github.com/saichler/l8web v0.0.0-20261120204925-7dad0334c0fa/go.mod h1:r2j6dgKs41L+dwaSh3hQ9OJN0RnQP0C8NWxAbAn+c8c=
-github.com/saichler/probler v0.0.0-20261205164755-42c22ddc2dcf h1:daWVnkJY8UKwgSOits/XXSgkw7RmfOjqQ9u93C2PvtY=
-github.com/saichler/probler v0.0.0-20261205164755-42c22ddc2dcf/go.mod h1:3SmozVci2+FIzlQkm7PuXcUxfG8Qjc+Nml1/0AJPQrc=
-golang.org/x/sys v0.50.0 h1:dkKZEFTEKaLr1sjhs0WiKqoi8Jj5nHbS3Njmx1UoMJs=
-golang.org/x/sys v0.50.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
-=======
 github.com/saichler/l8types v0.0.0-20261212042842-6aa9f568cac2 h1:eqw+vNIuA6+H9+65FZ9Zj8LfqFGfS8GN8XLb1Ng4gmA=
 github.com/saichler/l8types v0.0.0-20261212042842-6aa9f568cac2/go.mod h1:0+Snl9PYq+caqTu6OBVaw7mQVn0TrRY9OJz+GelHuM4=
 github.com/saichler/l8utils v0.0.0-20261205163920-7583a9e3fb43 h1:Sy9jhb2ptMU9n40xkU0/zX7Z1t5jZYwouL07+IpXdEk=
@@ -51,6 +32,5 @@ github.com/saichler/probler v0.0.0-20261211171252-e44be2c3219d h1:Bc0jDsnEjHsFPz
 github.com/saichler/probler v0.0.0-20261211171252-e44be2c3219d/go.mod h1:3SmozVci2+FIzlQkm7PuXcUxfG8Qjc+Nml1/0AJPQrc=
 golang.org/x/sys v0.51.0 h1:GiQbI5SIsPK6ijvHbEJTccHfVpu1NeUOzk2I0ojkU/s=
 golang.org/x/sys v0.51.0/go.mod h1:hNLxWAXmnKAxqDtdwIYC4bM9oQPEecfsnNMuSxOs3og=
->>>>>>> 54330f1 (Update go mod)
 google.golang.org/protobuf v1.36.12 h1:pJOKDDOyeXErUroCihFAd5LQuwXBSpVnKGrj5o/fwxc=
 google.golang.org/protobuf v1.36.12/go.mod h1:HTf+CrKn2C3g5S8VImy6tdcUvCska2kB7j23XfzDpco=
