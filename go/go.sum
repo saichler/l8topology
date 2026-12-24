@@ -18,8 +18,8 @@ github.com/saichler/l8reflect v0.0.0-20261217232120-7102e20557ca h1:4RBoGHcawouI
 github.com/saichler/l8reflect v0.0.0-20261217232120-7102e20557ca/go.mod h1:yCkCd5JQKqKG+dr6h0HYDiLvNAB8uLUUOdWApnWUw24=
 github.com/saichler/l8services v0.0.0-20261218015318-53dbeaba9f33 h1:wKtQXZpDw7eAnWU8xgSzHTCjKkTkFe0rT1TV5KmlYIY=
 github.com/saichler/l8services v0.0.0-20261218015318-53dbeaba9f33/go.mod h1:9c3fnIfjQmQ4kyk5Nm3+LsrRWOwmbXvIzK2Xmjf8f1c=
-github.com/saichler/l8srlz v0.0.0-20261107231636-a9b4921c0ee0 h1:iiC2rBC8HMlCL64osjsoQUBAYkiBCC8NWgJNytBPE4A=
-github.com/saichler/l8srlz v0.0.0-20261107231636-a9b4921c0ee0/go.mod h1:uDYNwF/5JUA39cg47kX8k+Qh5sI5WjfxgrfmCX5zmwo=
+github.com/saichler/l8srlz v0.0.0-20261224180614-0c0f7478226f h1:4uoSxQ0N0bRfbR/7qx5zDrEXJn/dxlevHFWZmWfQlRw=
+github.com/saichler/l8srlz v0.0.0-20261224180614-0c0f7478226f/go.mod h1:uDYNwF/5JUA39cg47kX8k+Qh5sI5WjfxgrfmCX5zmwo=
 github.com/saichler/l8test v0.0.0-20261201043628-9b7498083929 h1:h8rIAOzBmxWSArv5s05LzLfg7dD11aY9pe56NfR/Eqk=
 github.com/saichler/l8test v0.0.0-20261201043628-9b7498083929/go.mod h1:C4B8Zpv0L/Di/qB0lOWHOXF3r3Pz/6Oabu730TthWsc=
 github.com/saichler/l8types v0.0.0-20261217232031-a92dddc4d157 h1:Zgaf9sDROUdcNxNC/qMRMLKh0JZ/csJJQtumomCNXh0=

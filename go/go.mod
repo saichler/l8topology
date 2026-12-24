@@ -7,7 +7,7 @@ require (
 	github.com/saichler/l8pollaris v0.0.0-20261118162927-5e0bad7be52b
 	github.com/saichler/l8reflect v0.0.0-20261217232120-7102e20557ca
 	github.com/saichler/l8services v0.0.0-20261218015318-53dbeaba9f33
-	github.com/saichler/l8srlz v0.0.0-20261107231636-a9b4921c0ee0
+	github.com/saichler/l8srlz v0.0.0-20261224180614-0c0f7478226f
 	github.com/saichler/l8test v0.0.0-20261201043628-9b7498083929
 	github.com/saichler/l8types v0.0.0-20261217232031-a92dddc4d157
 	github.com/saichler/l8utils v0.0.0-20261215002308-2cec34c476cd
