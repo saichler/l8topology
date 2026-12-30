@@ -1,18 +1,18 @@
 module github.com/saichler/l8topology/go
 
-go 1.27.3
+go 1.26.1
 
 require (
-	github.com/saichler/l8bus v0.0.0-20261227005439-5024ec56ef7f
+	github.com/saichler/l8bus v0.0.0-20261230124341-b84703a129ca
 	github.com/saichler/l8pollaris v0.0.0-20261225195247-e65c2b90526e
 	github.com/saichler/l8reflect v0.0.0-20261217232120-7102e20557ca
-	github.com/saichler/l8services v0.0.0-20261227010348-3caa4fe22e6e
+	github.com/saichler/l8services v0.0.0-20261230133138-ad494ec78582
 	github.com/saichler/l8srlz v0.0.0-20261224180614-0c0f7478226f
 	github.com/saichler/l8test v0.0.0-20261201043628-9b7498083929
 	github.com/saichler/l8types v0.0.0-20261226142327-5d701bf03093
 	github.com/saichler/l8utils v0.0.0-20261215002308-2cec34c476cd
 	github.com/saichler/l8web v0.0.0-20261217232648-3d84fbcfd775
-	github.com/saichler/probler v0.0.0-20261226180814-12caffcd0dcc
+	github.com/saichler/probler v0.0.0-20261230135037-aa5d1ee179b5
 	google.golang.org/protobuf v1.36.12
 )
 
